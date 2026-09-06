@@ -2,6 +2,8 @@
 
 Countersign is a preflight safety gate for Coinbase tokenized stocks on Base. It checks the token, transfer policy, pause state, multiplier, Chainlink reference, executable DEX price, and liquidity before a transaction can be signed.
 
+Live app: https://countersign.midelabs.xyz
+
 ## Evidence capture
 
 The Phase 0 capture records all 13 canonical stock addresses, Chainlink answers, feed age, B20 multipliers, and Aerodrome Slipstream pool state at one Base block.
