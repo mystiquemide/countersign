@@ -1,0 +1,895 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-09-06T18:08:24.810Z",
+  "chain": {
+    "name": "Base Mainnet",
+    "chainId": 8453,
+    "blockNumber": "50964378",
+    "blockTimestamp": "1788718103",
+    "blockTimestampIso": "2026-09-06T18:08:23.000Z"
+  },
+  "rpc": {
+    "source": "default public Base RPC",
+    "fallbackConfigured": false
+  },
+  "usdc": {
+    "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "decimals": 6
+  },
+  "aerodrome": {
+    "factories": [
+      {
+        "label": "Slipstream CLFactory v2",
+        "address": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+        "tickSpacings": [
+          1,
+          50,
+          100,
+          200,
+          2000,
+          500,
+          10
+        ]
+      },
+      {
+        "label": "Slipstream CLFactory v1",
+        "address": "0xaDe65c38CD4849aDBA595a4323a8C7DdfE89716a",
+        "tickSpacings": [
+          1,
+          50,
+          100,
+          200,
+          2000,
+          10,
+          500
+        ]
+      },
+      {
+        "label": "Slipstream legacy CLFactory",
+        "address": "0x5e7BB104d84c7CB9B682AaC2F3d509f5F406809A",
+        "tickSpacings": [
+          1,
+          50,
+          100,
+          200,
+          2000,
+          10
+        ]
+      }
+    ]
+  },
+  "sources": {
+    "tokenizedStocks": "https://docs.base.org/specifications/b20/tokenized-stocks-on-base",
+    "b20Specification": "https://docs.base.org/specifications/b20/specification-overview",
+    "aerodromeSlipstream": "https://github.com/aerodrome-finance/slipstream"
+  },
+  "tokens": [
+    {
+      "symbol": "AAPLc",
+      "name": "Apple Inc.",
+      "tokenAddress": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+      "feedAddress": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "619402990000",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
+        "decimals": 8,
+        "answerRaw": "32008000000",
+        "priceUsd": "320.08",
+        "roundId": "36893488147419103373",
+        "updatedAt": "1788551915",
+        "updatedAtIso": "2026-09-04T19:58:35.000Z",
+        "ageSeconds": "166188",
+        "ageHours": "46.1633"
+      },
+      "aerodrome": {
+        "mainPool": {
+          "factory": "Slipstream CLFactory v2",
+          "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+          "tickSpacing": 10,
+          "pool": "0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0",
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+          "sqrtPriceX96": "44175676993491428474426172498",
+          "tick": "-11684",
+          "feePips": "500",
+          "liquidity": "278065978944817",
+          "stockBalance": "226746256471",
+          "usdcBalance": "812572489428",
+          "stockBalanceHuman": "2267.462565",
+          "usdcBalanceHuman": "812572.489428",
+          "priceUsd": "321.65680209",
+          "estimatedUsdTvl": "1541917.25",
+          "premiumPercent": "0.4926"
+        },
+        "candidateCount": 2,
+        "candidates": [
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 200,
+            "pool": "0x8FeaCB3AAC9499bA4F53aa16e9CD38c36C57765E",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+            "sqrtPriceX96": "44121294699818336384845192319",
+            "tick": "-11709",
+            "feePips": "3000",
+            "liquidity": "91713598",
+            "stockBalance": "241938",
+            "usdcBalance": "5767395",
+            "stockBalanceHuman": "0.002419",
+            "usdcBalanceHuman": "5.767395",
+            "priceUsd": "322.45021557",
+            "estimatedUsdTvl": "6.55",
+            "premiumPercent": "0.7405"
+          },
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 10,
+            "pool": "0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+            "sqrtPriceX96": "44175676993491428474426172498",
+            "tick": "-11684",
+            "feePips": "500",
+            "liquidity": "278065978944817",
+            "stockBalance": "226746256471",
+            "usdcBalance": "812572489428",
+            "stockBalanceHuman": "2267.462565",
+            "usdcBalanceHuman": "812572.489428",
+            "priceUsd": "321.65680209",
+            "estimatedUsdTvl": "1541917.25",
+            "premiumPercent": "0.4926"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "AMZNc",
+      "name": "Amazon.com Inc.",
+      "tokenAddress": "0xb200000000000000000000d9192b6B456483C2E8",
+      "feedAddress": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "297454000000",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
+        "decimals": 8,
+        "answerRaw": "25769395000",
+        "priceUsd": "257.69395",
+        "roundId": "36893488147419103408",
+        "updatedAt": "1788552475",
+        "updatedAtIso": "2026-09-04T20:07:55.000Z",
+        "ageSeconds": "165628",
+        "ageHours": "46.0078"
+      },
+      "aerodrome": {
+        "mainPool": {
+          "factory": "Slipstream CLFactory v2",
+          "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+          "tickSpacing": 10,
+          "pool": "0xd03Bc8C7F2FAedCe2aac81bF0444AEA08Ea06E9b",
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb200000000000000000000d9192b6B456483C2E8",
+          "sqrtPriceX96": "47195551764174395012569954687",
+          "tick": "-10362",
+          "feePips": "500",
+          "liquidity": "11455248122281",
+          "stockBalance": "21294278844",
+          "usdcBalance": "69853814791",
+          "stockBalanceHuman": "212.942788",
+          "usdcBalanceHuman": "69853.814791",
+          "priceUsd": "281.81041006",
+          "estimatedUsdTvl": "129863.31",
+          "premiumPercent": "9.3586"
+        },
+        "candidateCount": 1,
+        "candidates": [
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 10,
+            "pool": "0xd03Bc8C7F2FAedCe2aac81bF0444AEA08Ea06E9b",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb200000000000000000000d9192b6B456483C2E8",
+            "sqrtPriceX96": "47195551764174395012569954687",
+            "tick": "-10362",
+            "feePips": "500",
+            "liquidity": "11455248122281",
+            "stockBalance": "21294278844",
+            "usdcBalance": "69853814791",
+            "stockBalanceHuman": "212.942788",
+            "usdcBalanceHuman": "69853.814791",
+            "priceUsd": "281.81041006",
+            "estimatedUsdTvl": "129863.31",
+            "premiumPercent": "9.3586"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "COINc",
+      "name": "Coinbase Global Inc.",
+      "tokenAddress": "0xb200000000000000000000c85a31389D71F3ecfb",
+      "feedAddress": "0x408e44f504A7371a345F03a73dDC96A4b48e8aa7",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "0",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0x408e44f504A7371a345F03a73dDC96A4b48e8aa7",
+        "decimals": 8,
+        "answerRaw": "18473500000",
+        "priceUsd": "184.735",
+        "roundId": "36893488147419104123",
+        "updatedAt": "1788552101",
+        "updatedAtIso": "2026-09-04T20:01:41.000Z",
+        "ageSeconds": "166002",
+        "ageHours": "46.1117"
+      },
+      "aerodrome": {
+        "mainPool": null,
+        "candidateCount": 0,
+        "candidates": []
+      }
+    },
+    {
+      "symbol": "CRCLc",
+      "name": "Circle Internet Group Inc.",
+      "tokenAddress": "0xB20000000000000000000019f6E7C675b73C2e4D",
+      "feedAddress": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "0",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33",
+        "decimals": 8,
+        "answerRaw": "10165745000",
+        "priceUsd": "101.65745",
+        "roundId": "36893488147419104633",
+        "updatedAt": "1788548583",
+        "updatedAtIso": "2026-09-04T19:03:03.000Z",
+        "ageSeconds": "169520",
+        "ageHours": "47.0889"
+      },
+      "aerodrome": {
+        "mainPool": null,
+        "candidateCount": 0,
+        "candidates": []
+      }
+    },
+    {
+      "symbol": "GOOGLc",
+      "name": "Alphabet Inc.",
+      "tokenAddress": "0xb2000000000000000000002D0BA3164cc74f58B7",
+      "feedAddress": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "611369380000",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
+        "decimals": 8,
+        "answerRaw": "33871195000",
+        "priceUsd": "338.71195",
+        "roundId": "36893488147419103351",
+        "updatedAt": "1788531881",
+        "updatedAtIso": "2026-09-04T14:24:41.000Z",
+        "ageSeconds": "186222",
+        "ageHours": "51.7283"
+      },
+      "aerodrome": {
+        "mainPool": {
+          "factory": "Slipstream CLFactory v2",
+          "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+          "tickSpacing": 10,
+          "pool": "0xB1987CAD1682841b4b641d50E520777eC5Ab5542",
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb2000000000000000000002D0BA3164cc74f58B7",
+          "sqrtPriceX96": "43034855903273859299291215742",
+          "tick": "-12208",
+          "feePips": "500",
+          "liquidity": "392828693245328",
+          "stockBalance": "255730826323",
+          "usdcBalance": "1046919558539",
+          "stockBalanceHuman": "2557.308263",
+          "usdcBalanceHuman": "1046919.558539",
+          "priceUsd": "338.93659428",
+          "estimatedUsdTvl": "1913684.91",
+          "premiumPercent": "0.0663"
+        },
+        "candidateCount": 2,
+        "candidates": [
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 500,
+            "pool": "0x5E258Fa90fBd64Ed7a42E77C75E4ab352154BD74",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb2000000000000000000002D0BA3164cc74f58B7",
+            "sqrtPriceX96": "1461446703485210103287273052203988822378723970341",
+            "tick": "887271",
+            "feePips": "20000",
+            "liquidity": "0",
+            "stockBalance": "25",
+            "usdcBalance": "27",
+            "stockBalanceHuman": "0.000000",
+            "usdcBalanceHuman": "0.000027",
+            "priceUsd": "0.00000000",
+            "estimatedUsdTvl": "0.00",
+            "premiumPercent": "-100.0000"
+          },
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 10,
+            "pool": "0xB1987CAD1682841b4b641d50E520777eC5Ab5542",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb2000000000000000000002D0BA3164cc74f58B7",
+            "sqrtPriceX96": "43034855903273859299291215742",
+            "tick": "-12208",
+            "feePips": "500",
+            "liquidity": "392828693245328",
+            "stockBalance": "255730826323",
+            "usdcBalance": "1046919558539",
+            "stockBalanceHuman": "2557.308263",
+            "usdcBalanceHuman": "1046919.558539",
+            "priceUsd": "338.93659428",
+            "estimatedUsdTvl": "1913684.91",
+            "premiumPercent": "0.0663"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "INTCc",
+      "name": "Intel Corporation",
+      "tokenAddress": "0xB2000000000000000000004AFF16039bA04bdFBc",
+      "feedAddress": "0xAB657C39bac0D5886250D70849e2E3E008F2EECB",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "0",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0xAB657C39bac0D5886250D70849e2E3E008F2EECB",
+        "decimals": 8,
+        "answerRaw": "9561505000",
+        "priceUsd": "95.61505",
+        "roundId": "36893488147419104077",
+        "updatedAt": "1788551725",
+        "updatedAtIso": "2026-09-04T19:55:25.000Z",
+        "ageSeconds": "166378",
+        "ageHours": "46.2161"
+      },
+      "aerodrome": {
+        "mainPool": null,
+        "candidateCount": 0,
+        "candidates": []
+      }
+    },
+    {
+      "symbol": "METAc",
+      "name": "Meta Platforms Inc.",
+      "tokenAddress": "0xb2000000000000000000008bC8786B856E61707C",
+      "feedAddress": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "222888510000",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
+        "decimals": 8,
+        "answerRaw": "61523000000",
+        "priceUsd": "615.23",
+        "roundId": "36893488147419103532",
+        "updatedAt": "1788549007",
+        "updatedAtIso": "2026-09-04T19:10:07.000Z",
+        "ageSeconds": "169096",
+        "ageHours": "46.9711"
+      },
+      "aerodrome": {
+        "mainPool": {
+          "factory": "Slipstream CLFactory v2",
+          "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+          "tickSpacing": 10,
+          "pool": "0xEAF57753BC382E0324a1D43F72E7027705a2273E",
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb2000000000000000000008bC8786B856E61707C",
+          "sqrtPriceX96": "31960105335274213574354357568",
+          "tick": "-18158",
+          "feePips": "500",
+          "liquidity": "187654846589725",
+          "stockBalance": "89617461649",
+          "usdcBalance": "704543178180",
+          "stockBalanceHuman": "896.174616",
+          "usdcBalanceHuman": "704543.178180",
+          "priceUsd": "614.52953932",
+          "estimatedUsdTvl": "1255268.95",
+          "premiumPercent": "-0.1139"
+        },
+        "candidateCount": 1,
+        "candidates": [
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 10,
+            "pool": "0xEAF57753BC382E0324a1D43F72E7027705a2273E",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb2000000000000000000008bC8786B856E61707C",
+            "sqrtPriceX96": "31960105335274213574354357568",
+            "tick": "-18158",
+            "feePips": "500",
+            "liquidity": "187654846589725",
+            "stockBalance": "89617461649",
+            "usdcBalance": "704543178180",
+            "stockBalanceHuman": "896.174616",
+            "usdcBalanceHuman": "704543.178180",
+            "priceUsd": "614.52953932",
+            "estimatedUsdTvl": "1255268.95",
+            "premiumPercent": "-0.1139"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "MSFTc",
+      "name": "Microsoft Corporation",
+      "tokenAddress": "0xB200000000000000000000Ab99cFa739E253872B",
+      "feedAddress": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "55970000000",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
+        "decimals": 8,
+        "answerRaw": "49977800000",
+        "priceUsd": "499.778",
+        "roundId": "36893488147419103400",
+        "updatedAt": "1788536305",
+        "updatedAtIso": "2026-09-04T15:38:25.000Z",
+        "ageSeconds": "181798",
+        "ageHours": "50.4994"
+      },
+      "aerodrome": {
+        "mainPool": {
+          "factory": "Slipstream CLFactory v2",
+          "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+          "tickSpacing": 10,
+          "pool": "0x7103eB3c9590d1281f7dc03b2A9EE27C39dF5D54",
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xB200000000000000000000Ab99cFa739E253872B",
+          "sqrtPriceX96": "34632427913763132897701538738",
+          "tick": "-16552",
+          "feePips": "500",
+          "liquidity": "1919650424104",
+          "stockBalance": "15517972445",
+          "usdcBalance": "54974630473",
+          "stockBalanceHuman": "155.179724",
+          "usdcBalanceHuman": "54974.630473",
+          "priceUsd": "523.35127873",
+          "estimatedUsdTvl": "136188.14",
+          "premiumPercent": "4.7167"
+        },
+        "candidateCount": 1,
+        "candidates": [
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 10,
+            "pool": "0x7103eB3c9590d1281f7dc03b2A9EE27C39dF5D54",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xB200000000000000000000Ab99cFa739E253872B",
+            "sqrtPriceX96": "34632427913763132897701538738",
+            "tick": "-16552",
+            "feePips": "500",
+            "liquidity": "1919650424104",
+            "stockBalance": "15517972445",
+            "usdcBalance": "54974630473",
+            "stockBalanceHuman": "155.179724",
+            "usdcBalanceHuman": "54974.630473",
+            "priceUsd": "523.35127873",
+            "estimatedUsdTvl": "136188.14",
+            "premiumPercent": "4.7167"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "MSTRc",
+      "name": "Strategy Inc.",
+      "tokenAddress": "0xb2000000000000000000004884b426556b92883d",
+      "feedAddress": "0xB3cE282CD188b35DA0E38D8Bc7d58e33173D202a",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "152763437389",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0xB3cE282CD188b35DA0E38D8Bc7d58e33173D202a",
+        "decimals": 8,
+        "answerRaw": "14263235000",
+        "priceUsd": "142.63235",
+        "roundId": "36893488147419104539",
+        "updatedAt": "1788557393",
+        "updatedAtIso": "2026-09-04T21:29:53.000Z",
+        "ageSeconds": "160710",
+        "ageHours": "44.6417"
+      },
+      "aerodrome": {
+        "mainPool": {
+          "factory": "Slipstream CLFactory v2",
+          "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+          "tickSpacing": 10,
+          "pool": "0x8b27f626ab668197000BC722A1012022CAeD10E2",
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb2000000000000000000004884b426556b92883d",
+          "sqrtPriceX96": "66307480801744260977812561740",
+          "tick": "-3561",
+          "feePips": "500",
+          "liquidity": "4734796719240",
+          "stockBalance": "37757863264",
+          "usdcBalance": "42167293678",
+          "stockBalanceHuman": "377.578633",
+          "usdcBalanceHuman": "42167.293678",
+          "priceUsd": "142.76906360",
+          "estimatedUsdTvl": "96073.84",
+          "premiumPercent": "0.0959"
+        },
+        "candidateCount": 1,
+        "candidates": [
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 10,
+            "pool": "0x8b27f626ab668197000BC722A1012022CAeD10E2",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb2000000000000000000004884b426556b92883d",
+            "sqrtPriceX96": "66307480801744260977812561740",
+            "tick": "-3561",
+            "feePips": "500",
+            "liquidity": "4734796719240",
+            "stockBalance": "37757863264",
+            "usdcBalance": "42167293678",
+            "stockBalanceHuman": "377.578633",
+            "usdcBalanceHuman": "42167.293678",
+            "priceUsd": "142.76906360",
+            "estimatedUsdTvl": "96073.84",
+            "premiumPercent": "0.0959"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "NVDAc",
+      "name": "NVIDIA Corporation",
+      "tokenAddress": "0xb20000000000000000000078ee7ce2fE4908108C",
+      "feedAddress": "0x04689a41629776563E6822F76f2e57D148d28513",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "1373108020000",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0x04689a41629776563E6822F76f2e57D148d28513",
+        "decimals": 8,
+        "answerRaw": "22995730000",
+        "priceUsd": "229.9573",
+        "roundId": "36893488147419103545",
+        "updatedAt": "1788545055",
+        "updatedAtIso": "2026-09-04T18:04:15.000Z",
+        "ageSeconds": "173048",
+        "ageHours": "48.0689"
+      },
+      "aerodrome": {
+        "mainPool": {
+          "factory": "Slipstream CLFactory v2",
+          "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+          "tickSpacing": 10,
+          "pool": "0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9",
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb20000000000000000000078ee7ce2fE4908108C",
+          "sqrtPriceX96": "52101043643768446656009359795",
+          "tick": "-8384",
+          "feePips": "500",
+          "liquidity": "478001280564490",
+          "stockBalance": "397103803545",
+          "usdcBalance": "1627473095016",
+          "stockBalanceHuman": "3971.038035",
+          "usdcBalanceHuman": "1627473.095016",
+          "priceUsd": "231.24178966",
+          "estimatedUsdTvl": "2545743.04",
+          "premiumPercent": "0.5586"
+        },
+        "candidateCount": 2,
+        "candidates": [
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 200,
+            "pool": "0x204B5342c46A7E1BE3988E60aCB2b7aaCa2e40AB",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb20000000000000000000078ee7ce2fE4908108C",
+            "sqrtPriceX96": "52051692362572119129115492977",
+            "tick": "-8403",
+            "feePips": "3000",
+            "liquidity": "1536159516",
+            "stockBalance": "68865250",
+            "usdcBalance": "287254632",
+            "stockBalanceHuman": "0.688653",
+            "usdcBalanceHuman": "287.254632",
+            "priceUsd": "231.68048774",
+            "estimatedUsdTvl": "446.80",
+            "premiumPercent": "0.7494"
+          },
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 10,
+            "pool": "0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb20000000000000000000078ee7ce2fE4908108C",
+            "sqrtPriceX96": "52101043643768446656009359795",
+            "tick": "-8384",
+            "feePips": "500",
+            "liquidity": "478001280564490",
+            "stockBalance": "397103803545",
+            "usdcBalance": "1627473095016",
+            "stockBalanceHuman": "3971.038035",
+            "usdcBalanceHuman": "1627473.095016",
+            "priceUsd": "231.24178966",
+            "estimatedUsdTvl": "2545743.04",
+            "premiumPercent": "0.5586"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SNDKc",
+      "name": "Sandisk Corporation",
+      "tokenAddress": "0xb200000000000000000000397293Cb8cda9a10c5",
+      "feedAddress": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "14144000000",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
+        "decimals": 8,
+        "answerRaw": "173286740000",
+        "priceUsd": "1732.8674",
+        "roundId": "36893488147419104831",
+        "updatedAt": "1788553053",
+        "updatedAtIso": "2026-09-04T20:17:33.000Z",
+        "ageSeconds": "165050",
+        "ageHours": "45.8472"
+      },
+      "aerodrome": {
+        "mainPool": {
+          "factory": "Slipstream CLFactory v2",
+          "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+          "tickSpacing": 10,
+          "pool": "0x5A8236f575471e7BfCA2C8462a200c28f737246E",
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb200000000000000000000397293Cb8cda9a10c5",
+          "sqrtPriceX96": "18831574199867522644869663927",
+          "tick": "-28738",
+          "feePips": "500",
+          "liquidity": "562266280543",
+          "stockBalance": "4571944864",
+          "usdcBalance": "92677771260",
+          "stockBalanceHuman": "45.719449",
+          "usdcBalanceHuman": "92677.771260",
+          "priceUsd": "1770.05155491",
+          "estimatedUsdTvl": "173603.55",
+          "premiumPercent": "2.1458"
+        },
+        "candidateCount": 1,
+        "candidates": [
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 10,
+            "pool": "0x5A8236f575471e7BfCA2C8462a200c28f737246E",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb200000000000000000000397293Cb8cda9a10c5",
+            "sqrtPriceX96": "18831574199867522644869663927",
+            "tick": "-28738",
+            "feePips": "500",
+            "liquidity": "562266280543",
+            "stockBalance": "4571944864",
+            "usdcBalance": "92677771260",
+            "stockBalanceHuman": "45.719449",
+            "usdcBalanceHuman": "92677.771260",
+            "priceUsd": "1770.05155491",
+            "estimatedUsdTvl": "173603.55",
+            "premiumPercent": "2.1458"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SPCXc",
+      "name": "Space Exploration Technologies Corp.",
+      "tokenAddress": "0xb2000000000000000000007b9fcbd005511aCBd5",
+      "feedAddress": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "572345000000",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
+        "decimals": 8,
+        "answerRaw": "14810000000",
+        "priceUsd": "148.1",
+        "roundId": "36893488147419104200",
+        "updatedAt": "1788551627",
+        "updatedAtIso": "2026-09-04T19:53:47.000Z",
+        "ageSeconds": "166476",
+        "ageHours": "46.2433"
+      },
+      "aerodrome": {
+        "mainPool": {
+          "factory": "Slipstream CLFactory v2",
+          "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+          "tickSpacing": 10,
+          "pool": "0x0bf58fe0FAc935Ac69595c19B12Ba0d75E3F8c0E",
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb2000000000000000000007b9fcbd005511aCBd5",
+          "sqrtPriceX96": "64456679108043116180864772233",
+          "tick": "-4127",
+          "feePips": "500",
+          "liquidity": "3434937455388",
+          "stockBalance": "39923436761",
+          "usdcBalance": "107730408245",
+          "stockBalanceHuman": "399.234368",
+          "usdcBalanceHuman": "107730.408245",
+          "priceUsd": "151.08568391",
+          "estimatedUsdTvl": "168049.01",
+          "premiumPercent": "2.0160"
+        },
+        "candidateCount": 1,
+        "candidates": [
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 10,
+            "pool": "0x0bf58fe0FAc935Ac69595c19B12Ba0d75E3F8c0E",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb2000000000000000000007b9fcbd005511aCBd5",
+            "sqrtPriceX96": "64456679108043116180864772233",
+            "tick": "-4127",
+            "feePips": "500",
+            "liquidity": "3434937455388",
+            "stockBalance": "39923436761",
+            "usdcBalance": "107730408245",
+            "stockBalanceHuman": "399.234368",
+            "usdcBalanceHuman": "107730.408245",
+            "priceUsd": "151.08568391",
+            "estimatedUsdTvl": "168049.01",
+            "premiumPercent": "2.0160"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TSLAc",
+      "name": "Tesla Inc.",
+      "tokenAddress": "0xb2000000000000000000001e800a7f5189430cD0",
+      "feedAddress": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
+      "token": {
+        "decimals": 8,
+        "totalSupply": "172744000000",
+        "multiplier": "1000000000000000000",
+        "multiplierFactor": "1",
+        "transferPaused": false,
+        "optionalReadErrors": {}
+      },
+      "chainlink": {
+        "feedAddress": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
+        "decimals": 8,
+        "answerRaw": "35333495000",
+        "priceUsd": "353.33495",
+        "roundId": "36893488147419103612",
+        "updatedAt": "1788552157",
+        "updatedAtIso": "2026-09-04T20:02:37.000Z",
+        "ageSeconds": "165946",
+        "ageHours": "46.0961"
+      },
+      "aerodrome": {
+        "mainPool": {
+          "factory": "Slipstream CLFactory v2",
+          "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+          "tickSpacing": 10,
+          "pool": "0x469337fDcc5E8f38e2E4B670B04F57865D13a7BB",
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb2000000000000000000001e800a7f5189430cD0",
+          "sqrtPriceX96": "41996525793991933826959655685",
+          "tick": "-12696",
+          "feePips": "500",
+          "liquidity": "10334291670601",
+          "stockBalance": "19009358374",
+          "usdcBalance": "78758151476",
+          "stockBalanceHuman": "190.093584",
+          "usdcBalanceHuman": "78758.151476",
+          "priceUsd": "355.90364727",
+          "estimatedUsdTvl": "146413.15",
+          "premiumPercent": "0.7270"
+        },
+        "candidateCount": 1,
+        "candidates": [
+          {
+            "factory": "Slipstream CLFactory v2",
+            "factoryAddress": "0xf8f2eB4940CFE7d13603DDDD87f123820Fc061Ef",
+            "tickSpacing": 10,
+            "pool": "0x469337fDcc5E8f38e2E4B670B04F57865D13a7BB",
+            "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "token1": "0xb2000000000000000000001e800a7f5189430cD0",
+            "sqrtPriceX96": "41996525793991933826959655685",
+            "tick": "-12696",
+            "feePips": "500",
+            "liquidity": "10334291670601",
+            "stockBalance": "19009358374",
+            "usdcBalance": "78758151476",
+            "stockBalanceHuman": "190.093584",
+            "usdcBalanceHuman": "78758.151476",
+            "priceUsd": "355.90364727",
+            "estimatedUsdTvl": "146413.15",
+            "premiumPercent": "0.7270"
+          }
+        ]
+      }
+    }
+  ]
+}
