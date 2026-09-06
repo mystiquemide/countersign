@@ -74,6 +74,8 @@ export type ReceiptRecord = {
     name: string;
     decimals: number;
     canonical: boolean;
+    decoy: boolean;
+    disclosure: string | null;
   };
   amount: {
     usdc: string;

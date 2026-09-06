@@ -6,11 +6,13 @@ import {
 import type { StockConfig } from "../lib/stocks";
 
 const MAX_AMOUNT_USDC = parseUnits("1000000", 6);
+export const DECOY_DISCLOSURE = "decoy imposter deployed for the registry check demonstration, no liquidity.";
 
 export type ResolvedToken = {
   input: string;
   address: Address;
   config: StockConfig | null;
+  decoy: boolean;
 };
 
 export type ValidatedPreflightRequest = {
@@ -30,6 +32,16 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
 
+function configuredDecoyAddress(): Address | null {
+  const raw = process.env.DECOY_TOKEN_ADDRESS?.trim();
+  if (!raw) return null;
+  try {
+    return getAddress(raw);
+  } catch {
+    return null;
+  }
+}
+
 function resolveToken(raw: unknown): ResolvedToken {
   if (typeof raw !== "string") {
     throw new InputValidationError("Token must be a canonical ticker or a 20-byte address.");
@@ -44,15 +56,19 @@ function resolveToken(raw: unknown): ResolvedToken {
     const ticker = stock.symbol.slice(0, -1);
     return stock.symbol.toLowerCase() === normalized || ticker.toLowerCase() === normalized;
   });
+  const decoyAddress = configuredDecoyAddress();
   if (config) {
-    return { input, address: getAddress(config.tokenAddress), config };
+    const address = getAddress(config.tokenAddress);
+    return { input, address, config, decoy: decoyAddress !== null && address.toLowerCase() === decoyAddress.toLowerCase() };
   }
 
   try {
+    const address = getAddress(input);
     return {
       input,
-      address: getAddress(input),
+      address,
       config: null,
+      decoy: decoyAddress !== null && address.toLowerCase() === decoyAddress.toLowerCase(),
     };
   } catch {
     throw new InputValidationError("Token must be a canonical ticker or a valid address.");

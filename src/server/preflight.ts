@@ -15,7 +15,7 @@ import {
 import { getUsEquitySession } from "../lib/market-hours";
 import { evaluateVerdict, type CheckResult, type CheckStatus } from "../lib/preflight";
 import { getBaseClient, getRpcSourceLabel } from "./base-client";
-import { getOperationalWalletAddress, type ValidatedPreflightRequest } from "./validation";
+import { DECOY_DISCLOSURE, getOperationalWalletAddress, type ValidatedPreflightRequest } from "./validation";
 
 const ZERO_ADDRESS = "0x0000000000000000000000000000000000000000";
 const FEED_STALE_SECONDS = 90 * 60;
@@ -164,6 +164,8 @@ export type PreflightResult = {
     name: string;
     decimals: number;
     canonical: boolean;
+    decoy: boolean;
+    disclosure: string | null;
   };
   chain: {
     chainId: number;
@@ -664,14 +666,15 @@ export async function runPreflight(request: ValidatedPreflightRequest): Promise<
       { registered: true, oraclePaused: registryState.paused, registryMultiplier: formatUnits(registryState.multiplier, 18) },
     ));
   } else {
+    const decoyDisclosure = request.token.decoy ? ` ${DECOY_DISCLOSURE}` : "";
     checks.push(check(
       "registry",
       "Issuer registry",
       "FAIL",
       "NOT REGISTERED",
-      `${displaySymbol} is not registered in the Coinbase Onchain Registry.`,
+      `${displaySymbol} is not registered in the Coinbase Onchain Registry.${decoyDisclosure}`,
       registrySource,
-      { registered: false, error: readFailureDetail(registryRead) },
+      { registered: false, decoy: request.token.decoy, error: readFailureDetail(registryRead) },
     ));
   }
 
@@ -911,6 +914,8 @@ export async function runPreflight(request: ValidatedPreflightRequest): Promise<
       name: displayName,
       decimals: tokenDecimals,
       canonical: request.token.config !== null,
+      decoy: request.token.decoy,
+      disclosure: request.token.decoy ? DECOY_DISCLOSURE : null,
     },
     chain: {
       chainId: 8453,

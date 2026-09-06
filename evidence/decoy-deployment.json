@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "chainId": 8453,
+  "token": {
+    "address": "0x5bEB34b032eF68e26C8596b8aBD6cEC7475B3030",
+    "name": "NVIDIA Corporation",
+    "symbol": "NVDAc",
+    "decimals": 8,
+    "totalSupply": "0",
+    "disclosure": "decoy imposter deployed for the registry check demonstration, no liquidity"
+  },
+  "deployer": "0xfc9aeaA4230B10EB5F6b96F1C439606f490e3282",
+  "transactionHash": "0x49a35ce5dda9eeb0f32476f58a25052e48d7a7e22eb4116850b2d4953381372d",
+  "blockNumber": "50966559",
+  "deploymentMode": "recovered"
+}

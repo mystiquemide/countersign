@@ -30,6 +30,8 @@ function record(signature: Hex, signer: ReceiptRecord["signer"]): ReceiptRecord 
       name: "Test",
       decimals: 8,
       canonical: false,
+      decoy: false,
+      disclosure: null,
     },
     amount: { usdc: "10", raw: "10000000" },
     pool: null,
