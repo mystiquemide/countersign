@@ -27,6 +27,8 @@ The command requires `DECOY_DEPLOYER_PRIVATE_KEY` and `CONFIRM_MAINNET_WRITE=I_U
 npm run dev
 ```
 
+Set the server-only values in `.env.local` from `.env.example`. Receipts use private Vercel Blob storage when `BLOB_READ_WRITE_TOKEN` is set and local append-only files otherwise.
+
 Run the checks used by the project before opening a pull request:
 
 ```bash
