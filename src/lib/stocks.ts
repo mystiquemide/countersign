@@ -3,6 +3,16 @@ import type { Address } from "viem";
 export const BASE_CHAIN_ID = 8453;
 
 export const USDC_ADDRESS = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" as Address;
+export const COINBASE_ORACLE_REGISTRY = "0x3f3E8cf41cdd3b1D118c16471aB0113DfDDd5CaD" as Address;
+export const B20_POLICY_REGISTRY = "0x8453000000000000000000000000000000000002" as Address;
+export const AERODROME_CL_QUOTER = "0x514c8B5f54112481E28028F1166Bd78501089259" as Address;
+export const AERODROME_CL_ROUTER = "0x698Cb2b6dd822994581fEa6eA4Fc755d1363A92F" as Address;
+
+export const B20_POLICY_SCOPES = {
+  transferSender: "0xb81736c875ab819dd97f59f2a6542cfb731ad52b4ae15a6f24df2fb02b0327f5",
+  transferReceiver: "0x8a4b3fa2d8b921852bc0089c6ef0958aa6961897be36fd731330fe2cd23f8363",
+  transferExecutor: "0x10be5173aff2a44e748bd9acd8b19fe34689581398a9db7ba2fb671e786ff7d8",
+} as const;
 
 export type StockConfig = {
   symbol: string;

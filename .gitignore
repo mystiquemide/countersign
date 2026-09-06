@@ -40,6 +40,7 @@ yarn-error.log*
 /PROJECT_PLAN.md
 /PROJECT_STATE.md
 /memory.md
+/data/receipts/
 
 # vercel
 .vercel
