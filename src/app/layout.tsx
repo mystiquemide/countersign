@@ -15,6 +15,9 @@ const jetBrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Countersign | Base token preflight",
   description: "Seven live checks before a Coinbase tokenized stock swap on Base.",
+  other: {
+    "base:app_id": "6a9dc2a9a0f32b72bcf8512a",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
