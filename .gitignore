@@ -41,6 +41,8 @@ yarn-error.log*
 /PROJECT_STATE.md
 /memory.md
 /data/receipts/
+/out/
+/cache/
 
 # vercel
 .vercel

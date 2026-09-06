@@ -13,6 +13,14 @@ npm run capture:evidence
 
 The resulting block-anchored artifact is written to `evidence/freeze-window.json`.
 
+The repository also contains the disclosed zero-supply decoy used for the registry refusal proof. Build and deploy it only from a funded burner configured through `.env`:
+
+```bash
+npm run deploy:decoy
+```
+
+The command requires `DECOY_DEPLOYER_PRIVATE_KEY` and `CONFIRM_MAINNET_WRITE=I_UNDERSTAND_MAINNET_WRITE`. It refuses every other chain and proves the deployed token has zero supply before writing `evidence/decoy-deployment.json`.
+
 ## Development
 
 ```bash
